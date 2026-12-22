@@ -12,6 +12,7 @@ Se abre en http://127.0.0.1:3210.
 - **Productos**: costo, margen y precio de cada producto. Un margen propio o un precio fijo gana sobre el de la categoría.
 - **Márgenes**: margen por categoría.
 - **Compras**: registra una compra. El flete y otros gastos se reparten según el valor de cada producto, y puedes actualizar el costo.
+- **Catálogo**: genera el PDF para clientes con los precios de venta actuales. Puedes elegir categorías y ocultar los precios. Lo agotado no sale. Se arma en tu teléfono o computadora, no en el servidor.
 - **/catalogo.json**: catálogo para la página web, con precios de venta y sin costos.
 
 Precio = costo / (1 - margen), redondeado hacia arriba a múltiplos de L 5. No incluye ISV ni envío al cliente.
