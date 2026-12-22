@@ -5,7 +5,7 @@ if (!process.env.KISAI_CLAVE) { console.error('Falta tu clave. Agrega KISAI_CLAV
 const ip = Object.values(networkInterfaces()).flat().find(i => i.family === 'IPv4' && !i.internal)?.address;
 if (!ip) { console.error('No encontre una red. Conecta la computadora al wifi.'); process.exit(1); }
 if (spawnSync('npx', ['next', 'build'], { stdio: 'inherit' }).status) process.exit(1);
-console.log(`\nEn tu telefono, con el mismo wifi, abre http://${ip}:3220 (usuario: kisai)\n`);
+console.log(`\nEn tu telefono, con el mismo wifi, abre http://${ip}:3220/admin (usuario: kisai)\n`);
 const s = spawn('npx', ['next', 'start', '-H', '0.0.0.0', '-p', '3220'], { stdio: 'inherit' });
 for (const x of ['SIGINT', 'SIGTERM']) process.on(x, () => s.kill(x));
 s.on('exit', c => process.exit(c ?? 0));
