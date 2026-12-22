@@ -1,0 +1,2 @@
+import type { MetadataRoute } from 'next';
+export default function manifest(): MetadataRoute.Manifest { return { name: 'Kisai: anime, geek y accesorios', short_name: 'Kisai', description: 'Tienda de anime y geek de Tegucigalpa, con envíos a toda Honduras.', lang: 'es-HN', start_url: '/', scope: '/', display: 'standalone', background_color: '#E9F4FD', theme_color: '#599DDA', icons: [{ src: '/web/icono-192.png', sizes: '192x192', type: 'image/png' }, { src: '/web/icono-512.png', sizes: '512x512', type: 'image/png' }] }; }

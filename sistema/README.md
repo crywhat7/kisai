@@ -3,6 +3,9 @@
 - **Tienda pública** en `/`: categorías, personajes, buscador y pedido por Instagram. Muestra lo disponible con su precio de venta; nunca costos.
 - **Panel privado** en `/admin`: productos, márgenes, compras y catálogo en PDF. Pide el usuario `kisai` y tu `KISAI_CLAVE`.
 
+Los datos públicos (WhatsApp, universidades, ciudades y preguntas frecuentes) están en `lib/negocio.ts`; las comunidades (otaku, gótico, kawaii…), en `lib/comunidades.ts`.
+Para verificar el sitio en Google Search Console, agrega `GOOGLE_SITE_VERIFICATION` en Vercel con el código que te da Google.
+
 Al guardar un cambio en el panel publicado, la tienda se actualiza sola. Si lo guardas desde el panel de tu computadora, la tienda publicada puede tardar hasta una hora.
 
 Requiere Node 20.9 o más nuevo.
