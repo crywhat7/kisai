@@ -1,0 +1,18 @@
+# Claves
+.env*
+# Costos y material interno: no subir mientras el repo sea publico
+/sistema/db/catalogo-costos.json
+/Catalogo Kisai 2026/fuente/
+/Catalogo Kisai - Propuesta/
+/CATALOGO KISAI/
+/ReferenciasInstagram/
+/Catalogo Kawaii - Referencia.pdf
+*.zip
+# Generados
+node_modules/
+.next/
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+.vercel/
+.claude/
