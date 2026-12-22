@@ -23,7 +23,7 @@ export default async function Inicio() {
     <section className="sec"><h2>Elige tu onda</h2><Comunidades /></section>
     <section className="sec" id="categorias"><h2>Categorías</h2><Categorias /></section>
     {figs.length ? <section className="sec"><div className="tt"><h2>Para tu vitrina</h2><Link href="/c/figuras">Ver figuras</Link></div><Rejilla ts={figs.map(f => ({ ...f, fr: [] }))} /></section> : null}
-    <section className="sec pasos" id="pedir"><h2>Cómo pedir</h2><ol><li><b>Arma tu pedido</b><p>Agrega lo que te guste. Se guarda en tu teléfono mientras decides.</p></li><li><b>Envíalo por WhatsApp</b><p>El mensaje se escribe solo, con códigos y total. Tú solo tocas enviar.</p></li><li><b>Recíbelo</b><p>En la UNAH u otra universidad, en un punto de Tegucigalpa o por encomienda en cualquier ciudad de Honduras.</p></li></ol><p className="fre">¿Eres cliente frecuente? Obtienes un 10 % de descuento. <a href={wa('¡Hola, Kisai! Quiero saber del descuento para clientes frecuentes.')}>Pregúntanos</a></p></section>
+    <section className="sec pasos" id="pedir"><h2>Cómo pedir</h2><ol><li><b>Arma tu pedido</b><p>Agrega lo que te guste. Se guarda en tu teléfono mientras decides.</p></li><li><b>Envíalo por WhatsApp</b><p>El mensaje se escribe solo, con códigos y total. Tú solo tocas enviar.</p></li><li><b>Recíbelo</b><p>En la UNAH, en CEUTEC Centroamérica, en un punto de Tegucigalpa o por encomienda en cualquier ciudad de Honduras.</p></li></ol><p className="fre">¿Eres cliente frecuente? Obtienes un 10 % de descuento. <a href={wa('¡Hola, Kisai! Quiero saber del descuento para clientes frecuentes.')}>Pregúntanos</a></p></section>
     <section className="sec"><h2>Preguntas frecuentes</h2><Preguntas v={PREGUNTAS} /></section>
   </>;
 }

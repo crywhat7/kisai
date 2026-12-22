@@ -25,7 +25,7 @@ export default async function Layout({ children }: { children: React.ReactNode }
     <main id="contenido">{children}</main>
     <footer><div className="ft"><div><b className="logo">KISAI</b><p>Tienda en línea de anime, geek y accesorios de Tegucigalpa. Envíos a toda Honduras.</p><a href={wa(SALUDO)}>WhatsApp {WHATSAPP_VISIBLE}</a><a href={IG}>Instagram @kisai.hn</a></div>
       <nav aria-label="Comunidades"><b>Elige tu onda</b>{(await comunidades()).map(c => <Link key={c.slug} href={`/comunidad/${c.slug}`}>{c.corto}</Link>)}</nav>
-      <nav aria-label="Ayuda"><b>Comprar</b><Link href="/categorias">Categorías</Link><Link href="/personajes">Personajes</Link><Link href="/envios">Envíos y pagos</Link><Link href="/tegucigalpa">Entregas en Tegucigalpa</Link><Link href="/universidades">UNAH y universidades</Link></nav>
+      <nav aria-label="Ayuda"><b>Comprar</b><Link href="/categorias">Categorías</Link><Link href="/personajes">Personajes</Link><Link href="/envios">Envíos y pagos</Link><Link href="/tegucigalpa">Entregas en Tegucigalpa</Link><Link href="/universidades">Entregas en UNAH y CEUTEC</Link></nav>
       <img src="/web/mascota-1.webp" alt="" width={1000} height={508} loading="lazy" /></div></footer>
     <Barra /><Pestanas /><Ld d={negocio()} />
   </body></html>;
