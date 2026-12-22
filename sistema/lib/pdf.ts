@@ -185,7 +185,7 @@ export async function crearPdf(items: Item[], cats: Cat[], o: Opciones): Promise
     const con = ds.some(d => d.nombre), cap = con ? 84 : 46; let ih = 0; for (let r = 2; r < 9; r++) { ih = Math.floor((MAX - SH) / r - G - cap); if (ih <= w / a * 1.03) break; }
     const nom = tum && p.categoria === 'tumblers' && !p.nombre.startsWith('Vaso') ? 'Tumbler ' + p.nombre[0].toLowerCase() + p.nombre.slice(1) : p.nombre;
     S.seccion(p, nom, (tum ? p.medida : p.detalle) ?? '', ih + cap, troza(ds, c).map((t: Diseno[]) => ({ fotos: t.map(d => d.foto), fr: t.map(d => d.franquicia), dibuja: y => t.forEach((d, j) => {
-      const x = X + j * (w + G); tarjeta(x, y, w, ih + cap, 24); imagen(d.foto, x, y, w, ih, 24, p.codigo === 'CSG' || p.codigo === 'BIX' ? 'entera' : 'llena', p.codigo === 'CSP' || p.codigo === 'CSM', ih + cap);
+      const x = X + j * (w + G); tarjeta(x, y, w, ih + cap, 24); imagen(d.foto, x, y, w, ih, 24, 'llena', false, ih + cap);
       if (con && d.nombre) texto(corta(d.nombre, 32, 'b', w - 20), x + w / 2, y + ih + 38, 32, 'b', TINTA, 'c'); texto(d.codigo, x + w / 2, y + ih + cap - 13, 28, 'b', GRIS, 'c');
     }) })));
   };

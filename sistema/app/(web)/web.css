@@ -79,3 +79,6 @@ body{min-height:100dvh;display:flex;flex-direction:column}main{flex:1 0 auto;wid
 .dlg{width:100vw;max-width:100vw;margin:auto 0 0;border-radius:26px 26px 0 0;max-height:92dvh}.dlg>div{padding-bottom:calc(14px + env(safe-area-inset-bottom))}.dlg img{max-height:54dvh}
 }
 @media(max-width:350px){.cartel{padding:8px calc(var(--w)*.06)}.busq input,.busq button{height:46px}.pie b{font-size:21px}.tabs a{font-size:12px}}
+/* Figuras altas o anchas: se ven completas y el relleno sigue el color de su propia foto */
+:is(.im,.cats,.minis,.ped) img:is([src^="/pdf/pvc"],[src^="/pdf/tum"],[src^="/pdf/alc"],[src^="/pdf/gam"]){object-fit:contain;background:#CFC2F0}
+:is(.im,.cats,.minis,.ped) img[src^="/pdf/tum"]{background:#BEE6DE}:is(.im,.cats,.minis,.ped) img[src^="/pdf/alc"]{background:#F8E3A0}:is(.im,.cats,.minis,.ped) img[src^="/pdf/gam"]{background:#FBCFB2}
