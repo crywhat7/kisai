@@ -13,7 +13,7 @@ const g = Gasoek_One({ subsets: ['latin'], weight: '400', variable: '--g' });
 export const metadata: Metadata = {
   metadataBase: new URL(base()), title: { default: 'Kisai: tienda de anime y geek en Tegucigalpa, Honduras', template: '%s · Kisai' },
   description: 'Figuras, llaveros, peluches, gorras y accesorios de anime, Sanrio, Marvel y K-pop. Pide por WhatsApp: entrega en Tegucigalpa y la UNAH, y envíos a toda Honduras.',
-  applicationName: 'Kisai', manifest: '/manifest.webmanifest', formatDetection: { telephone: false }, appleWebApp: { title: 'Kisai', capable: true }, icons: { apple: '/web/icono-180.png' }, other: { 'geo.region': 'HN-FM', 'geo.placename': 'Tegucigalpa' },
+  applicationName: 'Kisai', manifest: '/manifest.webmanifest', formatDetection: { telephone: false }, appleWebApp: { title: 'Kisai', capable: true }, icons: { icon: [{ url: '/favicon.ico', sizes: '48x48' }, { url: '/web/favicon-192.png', sizes: '192x192', type: 'image/png' }], apple: '/web/icono-180.png' }, other: { 'geo.region': 'HN-FM', 'geo.placename': 'Tegucigalpa' },
   verification: process.env.GOOGLE_SITE_VERIFICATION ? { google: process.env.GOOGLE_SITE_VERIFICATION } : undefined,
   openGraph: { siteName: 'Kisai', locale: 'es_HN', type: 'website' }, twitter: { card: 'summary_large_image' },
 };
